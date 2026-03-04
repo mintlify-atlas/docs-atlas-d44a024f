@@ -1,0 +1,225 @@
+{
+  "projectType": "saas",
+  "projectName": "RedAmon",
+  "projectDescription": "An autonomous AI-powered red team framework that automates offensive security operations from reconnaissance to exploitation to post-exploitation with zero human intervention",
+  "theme": "aspen",
+  "primaryColor": "#94cb04",
+  "lightColor": "#545454",
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "system-requirements",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "core-concepts/architecture",
+              "core-concepts/reconnaissance-pipeline",
+              "core-concepts/ai-agent",
+              "core-concepts/attack-surface-graph",
+              "core-concepts/evograph",
+              "core-concepts/cypherfix"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/reconnaissance",
+              "features/exploitation",
+              "features/post-exploitation",
+              "features/gvm-scanner",
+              "features/github-secret-hunter",
+              "features/remote-shells",
+              "features/attack-paths",
+              "features/multi-session"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment-variables",
+              "configuration/ai-providers",
+              "configuration/project-settings",
+              "configuration/docker-compose"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/creating-first-project",
+              "guides/running-reconnaissance",
+              "guides/using-ai-agent",
+              "guides/exploiting-vulnerabilities",
+              "guides/managing-sessions",
+              "guides/automated-remediation",
+              "guides/development-mode"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Components",
+        "groups": [
+          {
+            "group": "Infrastructure",
+            "pages": [
+              "components/webapp",
+              "components/agent-orchestrator",
+              "components/recon-pipeline",
+              "components/kali-sandbox",
+              "components/graph-database",
+              "components/gvm-scanner"
+            ]
+          },
+          {
+            "group": "MCP Tools",
+            "pages": [
+              "components/mcp/overview",
+              "components/mcp/query-graph",
+              "components/mcp/web-search",
+              "components/mcp/network-tools",
+              "components/mcp/metasploit",
+              "components/mcp/hydra"
+            ]
+          },
+          {
+            "group": "CypherFix",
+            "pages": [
+              "components/cypherfix/overview",
+              "components/cypherfix/triage-agent",
+              "components/cypherfix/codefix-agent",
+              "components/cypherfix/github-integration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "REST API",
+            "pages": [
+              "api/overview",
+              "api/projects",
+              "api/agent",
+              "api/graph",
+              "api/reconnaissance",
+              "api/gvm",
+              "api/github-hunt",
+              "api/cypherfix",
+              "api/sessions"
+            ]
+          },
+          {
+            "group": "WebSocket API",
+            "pages": [
+              "api/websocket/agent",
+              "api/websocket/cypherfix-triage",
+              "api/websocket/cypherfix-codefix",
+              "api/websocket/logs"
+            ]
+          },
+          {
+            "group": "Neo4j Schema",
+            "pages": [
+              "api/neo4j/node-types",
+              "api/neo4j/relationships",
+              "api/neo4j/cypher-queries"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Security & Legal",
+        "groups": [
+          {
+            "group": "Legal",
+            "pages": [
+              "legal/disclaimer",
+              "legal/license",
+              "legal/responsible-use"
+            ]
+          },
+          {
+            "group": "Security",
+            "pages": [
+              "security/best-practices",
+              "security/isolation",
+              "security/data-handling"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Reference",
+            "pages": [
+              "resources/technology-stack",
+              "resources/architecture-diagrams",
+              "resources/cli-commands",
+              "resources/troubleshooting",
+              "resources/faq"
+            ]
+          },
+          {
+            "group": "Community",
+            "pages": [
+              "resources/contributing",
+              "resources/changelog",
+              "resources/roadmap"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "6-phase automated reconnaissance pipeline",
+    "LangGraph-based autonomous AI agent with ReAct pattern",
+    "Neo4j attack surface knowledge graph with 17 node types",
+    "Metasploit integration for CVE exploitation",
+    "THC Hydra brute force with 50+ protocol support",
+    "Phishing/social engineering with malicious payload generation",
+    "GVM/OpenVAS network vulnerability scanner with 170K+ NVTs",
+    "GitHub secret hunting across repositories",
+    "Multi-session parallel attack chains with EvoGraph evolution tracking",
+    "Interactive remote shell management with Command Whisperer",
+    "CypherFix automated vulnerability remediation with AI triage and code fixing",
+    "Real-time WebSocket streaming for all operations",
+    "Support for 400+ AI models across 5 providers",
+    "180+ per-project configuration parameters",
+    "Docker-based isolated execution environment"
+  ],
+  "publicApiSurface": [
+    "POST /api/projects - Create new penetration testing project",
+    "GET /api/projects/:id - Get project details",
+    "POST /api/recon/:projectId/start - Start reconnaissance pipeline",
+    "GET /api/recon/:projectId/status - Get reconnaissance status",
+    "POST /api/gvm/:projectId/start - Start GVM vulnerability scan",
+    "GET /api/gvm/:projectId/status - Get GVM scan status",
+    "POST /api/github-hunt/:projectId/start - Start GitHub secret hunting",
+    "GET /api/graph/:projectId - Query Neo4j knowledge graph",
+    "WebSocket /ws/agent/:sessionId - AI agent interaction",
+    "POST /api/agent/sessions - Create new agent session",
+    "GET /api/agent/sessions/:id - Get agent session details",
+    "POST /api/agent/sessions/:id/interact - Send command to remote shell",
+    "POST /api/cypherfix/triage/:projectId - Start vulnerability triage",
+    "POST /api/cypherfix/codefix/:projectId - Start code fix agent",
+    "WebSocket /ws/cypherfix/triage/:sessionId - Triage agent streaming",
+    "WebSocket /ws/cypherfix/codefix/:sessionId - CodeFix agent streaming",
+    "GET /api/conversations/:id/messages - Get conversation history",
+    "POST /api/agent/command-whisperer - NLP to shell command translation"
+  ]
+}
